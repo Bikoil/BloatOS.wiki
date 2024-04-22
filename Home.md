@@ -1,0 +1,127 @@
+# Welcome to BloatOS Documentation!
+### *I will be showing you how I was able to bloat ubuntu into an oblivion*
+
+
+__*PLEASE BE CAUTIOUS IF FOLLOWING THE DOCUMENTED STEPS, YOU MAY RUN INTO MULTIPLE ISSUES DURING INSTALL, THIS IS NOT MEANT TO BE*__
+
+
+***
+
+- At first, I got a Ubuntu Desktop ISO from [here](https://ubuntu.com/download/desktop) and then booted it up in a VM, then installed the following:
+
+# Desktop Environments
+- ___KDE Plasma___
+
+
+  - For KDE desktop, I installed `kubuntu-desktop` from apt and made sure to not miss a single app that KDE offers, you can do this by doing:
+```bash
+sudo apt install kubuntu-desktop
+```
+
+- ___XFCE___
+
+
+  - Now after installing KDE, I installed `xfce4` which was quite faster than KDE (due to its lightweightness, but hey who cares we want BLOAT!)
+```bash
+sudo apt install xfce4
+```
+
+- ___LXDE___
+
+
+  - `lxde`, like XFCE is pretty light (It's in the name, duh) so it took a pretty short time to install
+```bash
+sudo apt install lxde
+```
+
+- ___LXQT___
+
+
+  - `lxqt` like the other previously installed DE's was pretty easy to install (there is literally lightweight in the name)
+```bash
+sudo apt install lxqt
+```
+
+- ___DDE (Snap)___
+  - `deepin-dde` is available for install in `snap` but in apt it's not available by default, you could go to [this article](https://itsfoss.com/install-deepin-ubuntu/) if you want the apt version
+```bash
+sudo snap install --edge deepin-dde --devmode
+```
+Do note that DDE is not installable without these flags, and [snap store](https://snapcraft.io/install/deepin-dde/ubuntu) does not mention that
+
+
+- ___Cinnamon___
+  - `cinnamon` was pretty easy to install like the other DE's
+```bash
+sudo apt install cinnamon
+```
+Now all DE's have been installed
+
+*BUT WAIT, There is MORE!*
+# Window Managers
+Now that we have created an absolute abomination, why not double-down with WMs?
+
+For this, i only installed 2 WMs, Sway and AwesomeWM, this is because most WMs are already VERY lightweight
+
+- ___AwesomeWM___
+
+  - `awesome` was probably one of the fastest installs of them all
+```bash
+sudo apt install awesome
+```
+
+- ___Sway___
+  - `sway`, like Awesome, was pretty fast to install
+```bash
+sudo apt install sway
+```
+
+
+***
+
+
+
+
+Okay, DE's and WMs have been installed and the applications are absolutely flooded with uselessness, Now let's move on into applications.
+
+# Applications
+
+- ___Flatpak___
+  - `flatpak` will be a very essential role in bloating this system along with snap (which was pre-installed with ubuntu
+```bash
+sudo apt install flatpak
+```
+
+- ___Useless software___ 
+ - For the useless software I started with `opera`, everyone's favourite eh? no one uses opera in linux so this was perfect for bloat!
+```bash
+sudo snap install opera
+```
+  - Then, I was gonna install `discord` via `apt` but `snap` just made apt not work with that installation, so I just used snap
+```bash
+sudo snap install discord
+```
+  - Now for wine, I used apt to install `wine64`, which was very easy
+```bash
+sudo apt install wine64
+```
+  - I also installed `krita` because it just fit with the collection of useless apps, I also added `gimp` and `audacity` to the mix of editing apps
+```bash
+sudo apt install krita && sudo apt install gimp && sudo apt install audacity
+```
+  - Then I added neofetch because like... pretty system info!!!
+```bash
+sudo apt install neofetch
+```
+
+At this point your neofetch should look like this
+
+
+
+
+
+
+![image](https://github.com/Bikoil/BloatOS/assets/139659047/6a0e791f-aa30-462d-940e-6f55b28bf40c)
+
+
+*I will continue to update this wiki to keep bloating ubuntu, this is how far i have gotten*
