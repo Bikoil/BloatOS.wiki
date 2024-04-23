@@ -96,7 +96,7 @@ sudo apt install flatpak
 ```
 
 - ___Useless software___ 
- - For the useless software I started with `opera`, everyone's favourite eh? no one uses opera in linux so this was perfect for bloat!
+  - For the useless software I started with `opera`, everyone's favourite eh? no one uses opera in linux so this was perfect for bloat!
 ```bash
 sudo snap install opera
 ```
@@ -110,7 +110,7 @@ sudo apt install wine64
 ```
   - I also installed `krita` because it just fit with the collection of useless apps, I also added `gimp` and `audacity` to the mix of editing apps
 ```bash
-sudo apt install krita && sudo apt install gimp && sudo apt install audacity
+sudo apt install krita gimp audacity
 ```
   - Then I added neofetch because like... pretty system info!!!
 ```bash
@@ -128,3 +128,40 @@ At this point your neofetch should look like this
 
 
 *I will continue to update this wiki to keep bloating ubuntu, this is how far i have gotten*
+
+
+Here is the Script to bloat ubuntu
+```bash
+echo "WARNING: USE THIS AT YOUR OWN RISK"
+# Please update APT before running this script, remember to run this as root
+# kde installation 
+sudo apt install kubuntu-desktop
+# xfce installation 
+apt install xfce4
+# lxde installation 
+apt install lxde
+# lxqt installation 
+apt install lxqt
+# dde (snap version) installation 
+snap install --edge deepin-dde --devmode
+# cinnamon installation 
+apt install cinnamon
+# awesome installation 
+apt install awesome
+# sway installation 
+apt install sway
+
+
+# flatpak installation 
+apt install flatpak
+# opera installation 
+snap install opera
+# discord installation 
+snap install discord
+# wine installation 
+apt install wine64
+# krita, gimp and audacity installation 
+apt install krita audacity gimp 
+# neofetch installation 
+apt install neofetch
+```
