@@ -164,4 +164,5 @@ apt install wine64
 apt install krita audacity gimp 
 # neofetch installation 
 apt install neofetch
+echo "Congratulations, Your system is now Bloated!"
 ```
