@@ -135,7 +135,7 @@ Here is the Script to bloat ubuntu
 echo "WARNING: USE THIS AT YOUR OWN RISK"
 # Please update APT before running this script, remember to run this as root
 # kde installation 
-sudo apt install kubuntu-desktop
+apt install kubuntu-desktop
 # xfce installation 
 apt install xfce4
 # lxde installation 
