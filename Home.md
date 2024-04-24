@@ -186,10 +186,14 @@ snap install --edge deepin-dde --devmode
 apt install cinnamon
 # mate installation 
 apt install mate
+# budgie installation
+apt install ubuntu-budgie-desktop
 # awesome installation 
 apt install awesome
 # sway installation 
 apt install sway
+# dwm installation
+apt install dwm
 
 
 # flatpak installation 
@@ -204,5 +208,10 @@ apt install wine64
 apt install krita audacity gimp 
 # neofetch installation 
 apt install neofetch
+# ide installations
+apt install micro vim emacs ed kakoune
+snap install code
+# shell installation
+apt install fish ksh zsh
 echo "Congratulations, Your system is now Bloated!"
 ```
