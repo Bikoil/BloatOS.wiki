@@ -66,13 +66,20 @@ sudo apt install mate
 ```
 
 
+- ___Budgie___
+  - budgie is one of the kinda heavy DE's, which was perfect for this OS
+```bash
+sudo apt install ubuntu-budgie-desktop
+```
+
+
 Now all DE's have been installed
 
 *BUT WAIT, There is MORE!*
 # Window Managers
 Now that we have created an absolute abomination, why not double-down with WMs?
 
-For this, i only installed 2 WMs, Sway and AwesomeWM, this is because most WMs are already VERY lightweight
+For this, i only installed 3 WMs, Sway, AwesomeWM and Dwm, this is because most WMs are already VERY lightweight
 
 - ___AwesomeWM___
 
@@ -87,6 +94,11 @@ sudo apt install awesome
 sudo apt install sway
 ```
 
+- ___Dwm___
+  - `dwm` like the other wms was easy to install
+```bash
+sudo apt install dwm
+```
 
 ***
 
@@ -125,6 +137,23 @@ sudo apt install krita gimp audacity
 sudo apt install neofetch
 ```
 
+- ___Text Editors___
+  - Like DE's, no one agrees which Text editor is the best, so i installed most of the popular ones
+  - I started with VScode, i couldnt use apt (because snap was being dumb) so i had to use snap
+```bash
+sudo apt install code --classic
+```
+  - then I went for the other popular text editors in apt
+```bash
+sudo apt install micro vim emacs ed kakoune
+```
+
+- ___Shells___
+  - No one agrees which shell is the best, so i installed most of the popular ones (again lol)
+```bash
+sudo apt install fish ksh zsh
+```
+
 At this point your neofetch should look like this
 
 
@@ -132,7 +161,8 @@ At this point your neofetch should look like this
 
 
 
-![image](https://github.com/Bikoil/BloatOS/assets/139659047/6a0e791f-aa30-462d-940e-6f55b28bf40c)
+![image](https://github.com/Bikoil/BloatOS/assets/139659047/16efc414-b38d-4946-a50c-191d09fe399d)
+
 
 
 *I will continue to update this wiki to keep bloating ubuntu, this is how far i have gotten*
