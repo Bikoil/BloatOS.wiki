@@ -58,6 +58,14 @@ Do note that DDE is not installable without these flags, and [snap store](https:
 ```bash
 sudo apt install cinnamon
 ```
+
+- ___MATE___
+  - for `mate` I honestly expected it to be lightweight like XFCE or LXQT, but it was actually a bit heavier 
+```bash
+sudo apt install mate
+```
+
+
 Now all DE's have been installed
 
 *BUT WAIT, There is MORE!*
@@ -146,6 +154,8 @@ apt install lxqt
 snap install --edge deepin-dde --devmode
 # cinnamon installation 
 apt install cinnamon
+# mate installation 
+apt install mate
 # awesome installation 
 apt install awesome
 # sway installation 
