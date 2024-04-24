@@ -1,5 +1,5 @@
 # Welcome to BloatOS Documentation!
-### *I will be showing you how I was able to bloat ubuntu into an oblivion*
+I will be showing you how I was able to bloat ubuntu into an oblivion
 
 
 ***
